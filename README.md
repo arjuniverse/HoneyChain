@@ -19,52 +19,60 @@ Developed as a **Smart India Hackathon (SIH) prototype** aligned with the **KVIC
 
 ## System Architecture
 
-The platform follows a layered architecture connecting beekeeper devices, IoT telemetry, AI processing, application services, blockchain-based traceability, and consumer verification.
-## System Architecture
+The Honey Chain platform follows a layered architecture connecting **beekeepers, laboratory staff, consumers, KVIC administrators, IoT monitoring, AI alerts, application services, traceability, and marketplace services**.
 
 ### Use Case Diagram
 
-The following use case diagram illustrates how the major stakeholders interact
-with the Honey Chain platform.
+The following use case diagram shows how the major users interact with the Honey Chain platform.
 
 ```mermaid
 flowchart LR
-    ...
-### Data Flow
 
-```text
-Hive / Beekeeper
-       │
-       ▼
-IoT Telemetry
-       │
-       ▼
-AI Monitoring & Alerts
-       │
-       ▼
-Hive Management
-       │
-       ▼
-Honey Harvest
-       │
-       ▼
-Batch Creation
-       │
-       ├──────────────► Laboratory Quality Testing
-       │
-       ▼
-Hash-Chained Traceability Record
-       │
-       ▼
-QR Code / Traceability Passport
-       │
-       ▼
-Consumer Verification
-       │
-       ▼
-Marketplace & Verified Honey
-```
+    B((Beekeeper))
+    L((Lab Technician))
+    C((Consumer))
+    A((KVIC Admin))
+    M((Buyer))
 
+    subgraph HC["Honey Chain Platform"]
+
+        U1([Manage Hives])
+        U2([Monitor IoT Data])
+        U3([Receive AI Alerts])
+        U4([Create Honey Batch])
+        U5([View Traceability])
+        U6([Submit Quality Report])
+        U7([Verify Honey via QR])
+        U8([Manage Beekeepers])
+        U9([View System Analytics])
+        U10([Manage Marketplace])
+        U11([View Verified Honey])
+        U12([Use Voice Assistant])
+
+    end
+
+    B --> U1
+    B --> U2
+    B --> U3
+    B --> U4
+    B --> U5
+    B --> U12
+
+    L --> U6
+    L --> U5
+
+    C --> U7
+    C --> U5
+    C --> U11
+    C --> U12
+
+    A --> U8
+    A --> U9
+    A --> U5
+    A --> U10
+
+    M --> U10
+    M --> U11
 ## Technology Stack
 
 | Layer        | Technology                                 |
