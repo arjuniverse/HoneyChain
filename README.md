@@ -73,6 +73,8 @@ flowchart LR
 
     M --> U10
     M --> U11
+```
+
 ## Technology Stack
 
 | Layer        | Technology                                 |
