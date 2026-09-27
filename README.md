@@ -20,65 +20,16 @@ Developed as a **Smart India Hackathon (SIH) prototype** aligned with the **KVIC
 ## System Architecture
 
 The platform follows a layered architecture connecting beekeeper devices, IoT telemetry, AI processing, application services, blockchain-based traceability, and consumer verification.
+## System Architecture
 
-```text
-                         ┌──────────────────────────────┐
-                         │        USER INTERFACES       │
-                         ├──────────────────────────────┤
-                         │ Beekeeper │ Admin │ Lab      │
-                         │ Consumer  │ Marketplace     │
-                         │ Voice Assistant              │
-                         └──────────────┬───────────────┘
-                                        │
-                                        ▼
-                         ┌──────────────────────────────┐
-                         │       REACT FRONTEND         │
-                         │        + Tailwind CSS        │
-                         ├──────────────────────────────┤
-                         │ Dashboards • QR Verification │
-                         │ Hive Monitoring • Batch View │
-                         │ Marketplace • Voice UI      │
-                         └──────────────┬───────────────┘
-                                        │ REST API
-                                        ▼
-                         ┌──────────────────────────────┐
-                         │       APPLICATION API        │
-                         │     Node.js + Express        │
-                         ├──────────────────────────────┤
-                         │ Authentication / Users       │
-                         │ Hive & IoT Management        │
-                         │ Batch Traceability           │
-                         │ Lab Quality Records          │
-                         │ AI Alerts & Simulations      │
-                         │ Marketplace Services         │
-                         └───────┬───────────┬──────────┘
-                                 │           │
-                  ┌──────────────┘           └──────────────┐
-                  ▼                                         ▼
-       ┌──────────────────────┐                 ┌──────────────────────┐
-       │   IoT + AI LAYER     │                 │   TRACEABILITY       │
-       ├──────────────────────┤                 ├──────────────────────┤
-       │ Hive Telemetry       │                 │ Hash-Chained Ledger  │
-       │ Temperature          │                 │ Batch Events         │
-       │ Humidity             │                 │ QR Verification      │
-       │ Hive Weight          │                 │ Provenance Records   │
-       │ Stress Detection     │                 └──────────┬───────────┘
-       │ AI Alerts            │                            │
-       └──────────┬───────────┘                            │
-                  │                                        │
-                  └────────────────┬───────────────────────┘
-                                   ▼
-                         ┌──────────────────────────────┐
-                         │       DATA PERSISTENCE       │
-                         ├──────────────────────────────┤
-                         │ SQLite / node:sqlite         │
-                         │ Hive Data                    │
-                         │ Batch Records                │
-                         │ Quality Reports              │
-                         │ Blockchain Events            │
-                         └──────────────────────────────┘
-```
+### Use Case Diagram
 
+The following use case diagram illustrates how the major stakeholders interact
+with the Honey Chain platform.
+
+```mermaid
+flowchart LR
+    ...
 ### Data Flow
 
 ```text
