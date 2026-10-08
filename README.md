@@ -1,21 +1,4 @@
-# Honey Chain — KVIC Honey Traceability & Smart Beekeeping
 
-**Honey Chain** is an AI + IoT + Blockchain + QR-based platform designed to improve **honey traceability, hive monitoring, quality verification, and market transparency** for rural beekeepers.
-
-Developed as a **Smart India Hackathon (SIH) prototype** aligned with the **KVIC Honey Mission**, the platform connects beekeepers, laboratories, administrators, consumers, and marketplaces through a unified digital ecosystem.
-
-## Key Features
-
-* **Smart Beekeeping Dashboard** — Monitor hive conditions, productivity, and alerts.
-* **IoT Hive Monitoring** — Simulated real-time telemetry for temperature, humidity, weight, and hive conditions.
-* **AI-Based Alerts** — Detect abnormal hive readings and potential stress conditions.
-* **Blockchain Traceability** — Maintain tamper-evident, hash-chained records for honey batches.
-* **QR-Based Consumer Verification** — Consumers can scan a QR code to view a honey batch's traceability passport.
-* **Laboratory Quality Module** — Record and associate quality-testing information with honey batches.
-* **KVIC Command Centre** — Administrative monitoring of beekeepers, hives, batches, and system activity.
-* **Marketplace** — Connect verified honey batches with consumers and buyers.
-* **Multilingual Voice Assistant** — Supports **English, हिन्दी, and ಕನ್ನಡ** for improved accessibility.
-* **Offline-First Beekeeper Workflow** — Designed around local data capture and synchronization for field environments.
 
 ## System Architecture
 
